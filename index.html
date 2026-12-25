@@ -5,6 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NovaSkill: нужен ли собственный отдел продаж</title>
 <meta name="description" content="Интерактивный отчёт: стоит ли NovaSkill переходить от аутсорсинга к собственному отделу продаж и какой нужен штат.">
+<script>
+// AM 25/Dec/26 - Google Analytics, only on the published page: local opens are not counted
+if ( location.hostname === "undreynsk.github.io" ) {
+  const GA_ID = "G-YXCQMW2BWN";
+  const tag   = document.createElement( "script" );
+  tag.async = true;
+  tag.src   = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
+  document.head.append( tag );
+
+  window.dataLayer = window.dataLayer || [];
+  // AM 25/Dec/26 - gtag needs the raw arguments object, not an array
+  window.gtag = function () { dataLayer.push( arguments ); };
+  gtag( "js", new Date() );
+  gtag( "config", GA_ID );
+}
+</script>
 <style>
 :root {
   color-scheme: light;
